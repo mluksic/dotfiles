@@ -145,7 +145,7 @@ automatically-unhide-macos-hidden-apps = false
     #alt-o = 'workspace O'
     alt-p = 'workspace P'
     #alt-q = 'workspace Q'
-    #alt-r = 'workspace R'
+    alt-r = 'workspace R'
     alt-s = 'workspace S'
     alt-t = 'workspace T'
     #alt-u = 'workspace U'
@@ -226,6 +226,10 @@ automatically-unhide-macos-hidden-apps = false
 
     [[on-window-detected]]
         if.app-id = 'com.jetbrains.goland'
+        run = ['move-node-to-workspace D']
+
+    [[on-window-detected]]
+        if.app-id = 'com.jetbrains.rustrover'
         run = ['move-node-to-workspace D']
 
     [[on-window-detected]]
